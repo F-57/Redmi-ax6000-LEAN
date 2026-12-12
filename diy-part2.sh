@@ -92,7 +92,7 @@ change_name "feeds/luci/applications/luci-app-mosdns/po/zh_Hans/mosdns.po" "MosD
 change_name "feeds/luci/applications/luci-app-openclash/po/zh-cn/openclash.zh-cn.po" "OpenClash" "科学上网"
 change_name "feeds/luci/applications/luci-app-lucky/po/zh_Hans/lucky.po" "Lucky" "网络工具"
 change_name "feeds/luci/applications/luci-app-cloudflared/po/zh_Hans/cloudflared.po" "Cloudflare Zero Trust Tunnel" "全球隧道"
-
+change_name "feeds/luci/applications/luci-app-tailscale-community/po/zh_Hans/community.po" "Tailscale" "异地组网"
 # 移动 Cloudflare 菜单从 VPN 到 Services
 CF_MENU="feeds/luci/applications/luci-app-cloudflared/root/usr/share/luci/menu.d/luci-app-cloudflared.json"
 if [ -f "$CF_MENU" ]; then
@@ -127,6 +127,7 @@ CONFIG_PACKAGE_luci-theme-vantage=y
 CONFIG_PACKAGE_luci-app-lucky=y
 CONFIG_PACKAGE_luci-app-airconnect=y
 CONFIG_PACKAGE_luci-app-cloudflared=y
+CONFIG_PACKAGE_luci-app-tailscale-community=y
 CONFIG_PACKAGE_luci-app-upnp=y
 CONFIG_PACKAGE_luci-app-ttyd=y
 EOF
