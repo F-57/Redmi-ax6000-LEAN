@@ -63,6 +63,7 @@ change_name() {
 
 change_name "feeds/luci/modules/luci-base/po/zh_Hans/base.po" "Processes" "系统进程"
 change_name "feeds/luci/applications/luci-app-upnp/po/zh_Hans/upnp.po" "UPnP IGD & PCP" "端口映射"
+change_name "feeds/luci/applications/luci-app-usteer/po/zh_Hans/usteer.po" "Usteer" "漫游引导"
 # 移动 Cloudflare 菜单从 VPN 到 Services
 CF_MENU="feeds/luci/applications/luci-app-cloudflared/root/usr/share/luci/menu.d/luci-app-cloudflared.json"
 if [ -f "$CF_MENU" ]; then
@@ -87,4 +88,9 @@ chmod +x ./files/etc/rc.local
 cat >> .config <<EOF
 CONFIG_PACKAGE_luci-app-vantage=y
 CONFIG_PACKAGE_luci-theme-vantage=y
+CONFIG_PACKAGE_usteer=y
+CONFIG_PACKAGE_luci-app-usteer=y
+CONFIG_PACKAGE_dockerd=y
+CONFIG_PACKAGE_docker=y
+CONFIG_PACKAGE_luci-app-dockerman=y
 EOF
