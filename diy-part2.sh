@@ -2,8 +2,8 @@
 
 # IP 网段及服务地址配置
 CFG_FILE="./package/base-files/files/bin/config_generate"
-sed -i 's/192.168.1.1/10.0.0.1/g' $CFG_FILE
-sed -i 's/192.168.\$((addr_offset++))/10.0.\$((addr_offset++))/g' $CFG_FILE
+sed -i 's/192.168.1.1/192.168.1.2/g' $CFG_FILE
+# sed -i 's/192.168.\$((addr_offset++))/10.0.\$((addr_offset++))/g' $CFG_FILE
 
 # 红米 AX6000 硬件设备树补丁 (512MB 闪存 / 1GB 内存)
 DTS_FILE=$(find target/linux/mediatek/ -name "mt7986a-xiaomi-redmi-router-ax6000.dts")
