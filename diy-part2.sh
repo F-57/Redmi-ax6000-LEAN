@@ -46,6 +46,7 @@ function git_sparse_clone() {
 
 # 下载软件包
 git_sparse_clone main https://github.com/anothaDev/luci-theme-vantage luci-app-vantage luci-theme-vantage
+git_sparse_clone main https://github.com/fxfall/zmesh-agent zmesh-agent
 
 # 更改菜单名字 定义一个快捷函数：参数1是文件路径，参数2是原始文字，参数3是目标文字
 change_name() {
@@ -92,5 +93,6 @@ CONFIG_PACKAGE_usteer=y
 CONFIG_PACKAGE_luci-app-usteer=y
 CONFIG_PACKAGE_dockerd=y
 CONFIG_PACKAGE_docker=y
+CONFIG_PACKAGE_zmesh-agent=y
 CONFIG_PACKAGE_luci-app-dockerman=y
 EOF
