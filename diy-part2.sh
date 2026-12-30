@@ -87,12 +87,14 @@ chmod +x ./files/etc/rc.local
 
 # 集成软件 预置编译选项 (写入 .config)
 cat >> .config <<EOF
+# CONFIG_PACKAGE_luci-theme-design is not set
+# CONFIG_PACKAGE_luci-app-design-config is not set
+# CONFIG_PACKAGE_luci-app-ssr-plus is not set
+# CONFIG_PACKAGE_luci-app-upnp is not set
 CONFIG_PACKAGE_luci-app-vantage=y
 CONFIG_PACKAGE_luci-theme-vantage=y
 CONFIG_PACKAGE_usteer=y
 CONFIG_PACKAGE_luci-app-usteer=y
-CONFIG_PACKAGE_dockerd=y
-CONFIG_PACKAGE_docker=y
 CONFIG_PACKAGE_zmesh-agent=y
 CONFIG_PACKAGE_luci-app-dockerman=y
 EOF
