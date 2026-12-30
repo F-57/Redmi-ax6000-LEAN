@@ -95,8 +95,6 @@ cat >> .config <<EOF
 # CONFIG_PACKAGE_luci-app-upnp is not set
 CONFIG_PACKAGE_luci-app-vantage=y
 CONFIG_PACKAGE_luci-theme-vantage=y
-CONFIG_PACKAGE_usteer=y
-CONFIG_PACKAGE_luci-app-usteer=y
 CONFIG_PACKAGE_zmesh-agent=y
 CONFIG_PACKAGE_luci-app-dockerman=y
 EOF
