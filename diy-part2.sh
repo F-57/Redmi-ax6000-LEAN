@@ -47,7 +47,7 @@ function git_sparse_clone() {
 # 下载软件包
 git_sparse_clone main https://github.com/anothaDev/luci-theme-vantage luci-app-vantage luci-theme-vantage
 git_sparse_clone main https://github.com/fxfall/zmesh-agent zmesh-agent
-
+git_sparse_clone main https://github.com/huladabang/luci-theme-maofan packages
 # 更改菜单名字 定义一个快捷函数：参数1是文件路径，参数2是原始文字，参数3是目标文字
 change_name() {
     local file=$1
@@ -93,8 +93,14 @@ cat >> .config <<EOF
 # CONFIG_PACKAGE_luci-app-design-config is not set
 # CONFIG_PACKAGE_luci-app-ssr-plus is not set
 # CONFIG_PACKAGE_luci-app-upnp is not set
-CONFIG_PACKAGE_luci-app-vantage=y
-CONFIG_PACKAGE_luci-theme-vantage=y
+# CONFIG_PACKAGE_luci-app-vantage is not set
+# CONFIG_PACKAGE_luci-theme-vantage is not set
 CONFIG_PACKAGE_zmesh-agent=y
+CONFIG_PACKAGE_luci-app-ttyd=y
 CONFIG_PACKAGE_luci-app-dockerman=y
+CONFIG_PACKAGE_maofan-data=y
+CONFIG_PACKAGE_maofan-stun=y
+CONFIG_PACKAGE_luci-app-maofan=y
+CONFIG_PACKAGE_luci-theme-maofan=y
+CONFIG_PACKAGE_nlbwmon=y
 EOF
