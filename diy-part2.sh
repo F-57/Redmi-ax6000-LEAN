@@ -92,7 +92,6 @@ cat >> .config <<EOF
 # CONFIG_PACKAGE_luci-app-vantage is not set
 # CONFIG_PACKAGE_luci-theme-vantage is not set
 CONFIG_PACKAGE_zmesh-agent=y
-CONFIG_PACKAGE_luci-app-ttyd=y
 CONFIG_PACKAGE_luci-app-dockerman=y
 CONFIG_PACKAGE_maofan-data=y
 CONFIG_PACKAGE_maofan-stun=y
