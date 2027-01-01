@@ -5,6 +5,13 @@ CFG_FILE="./package/base-files/files/bin/config_generate"
 sed -i 's/192.168.1.1/192.168.1.2/g' $CFG_FILE
 # sed -i 's/192.168.\$((addr_offset++))/10.0.\$((addr_offset++))/g' $CFG_FILE
 
+# WIFI配置 修改地区 SSID 加密 密码
+WIFI_FILE="./package/kernel/mac80211/files/lib/wifi/mac80211.sh"
+sed -i 's/country="US"/country="CN"/' $WIFI_FILE
+sed -i 's/ssid="LEDE"/ssid="Pdx_Network"/' $WIFI_FILE
+sed -i 's/encryption="none"/encryption="sae-mixed"/' $WIFI_FILE
+sed -i '/country="CN"/a\\t[ -n "$key" ] || key="cw010203"' $WIFI_FILE
+
 # 红米 AX6000 硬件设备树补丁 (512MB 闪存 / 1GB 内存)
 DTS_FILE=$(find target/linux/mediatek/ -name "mt7986a-xiaomi-redmi-router-ax6000.dts")
 sed -i 's/reg = <0x600000 0x6e00000>/reg = <0x600000 0x1ea00000>/' $DTS_FILE
