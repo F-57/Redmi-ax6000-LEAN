@@ -96,8 +96,8 @@ chmod +x ./files/etc/rc.local
 
 # 集成软件 预置编译选项 (写入 .config)
 cat >> .config <<EOF
-CONFIG_PACKAGE_luci-app-vantage is not set
-CONFIG_PACKAGE_luci-theme-vantage is not set
+CONFIG_PACKAGE_luci-app-vantage=y
+CONFIG_PACKAGE_luci-theme-vantage=y
 CONFIG_PACKAGE_zmesh-agent=y
 CONFIG_PACKAGE_luci-app-dockerman=y
 EOF
