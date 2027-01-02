@@ -55,8 +55,8 @@ function git_sparse_clone() {
 
 # 下载软件包
 git_sparse_clone main https://github.com/anothaDev/luci-theme-vantage luci-app-vantage luci-theme-vantage
-git_sparse_clone next https://github.com/vhu231/ZWRT-Mod package/fxfall/zmesh-agent/zmesh-agent
-git_sparse_clone main https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community luci-app-tailscale-community
+git_sparse_clone master https://github.com/vhu231/ZWRT-Mod package/fxfall/zmesh-agent/zmesh-agent
+git_sparse_clone master https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community luci-app-tailscale-community
 
 # 更改菜单名字 定义一个快捷函数：参数1是文件路径，参数2是原始文字，参数3是目标文字
 change_name() {
