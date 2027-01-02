@@ -56,7 +56,6 @@ function git_sparse_clone() {
 # 下载软件包
 git_sparse_clone main https://github.com/anothaDev/luci-theme-vantage luci-app-vantage luci-theme-vantage
 git_sparse_clone master https://github.com/vhu231/ZWRT-Mod package/fxfall/zmesh-agent/zmesh-agent
-git_sparse_clone master https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community luci-app-tailscale-community
 
 # 更改菜单名字 定义一个快捷函数：参数1是文件路径，参数2是原始文字，参数3是目标文字
 change_name() {
@@ -76,7 +75,7 @@ change_name "feeds/luci/modules/luci-base/po/zh_Hans/base.po" "Processes" "系�
 change_name "feeds/luci/applications/luci-app-upnp/po/zh_Hans/upnp.po" "UPnP IGD & PCP" "端口映射"
 change_name "feeds/luci/applications/luci-app-usteer/po/zh_Hans/usteer.po" "Usteer" "漫游引导"
 change_name "feeds/luci/applications/luci-app-dockerman/po/zh_Hans/dockerman.po" "Dockerman JS" "主机容器"
-change_name "package/luci-app-tailscale-community/po/zh_Hans/community.po" "Tailscale" "虚拟组网"
+change_name "feeds/luci/applications/luci-app-tailscale-community/po/zh_Hans/community.po" "Tailscale" "虚拟组网"
 
 # 移动 Cloudflare 菜单从 VPN 到 Services
 CF_MENU="feeds/luci/applications/luci-app-cloudflared/root/usr/share/luci/menu.d/luci-app-cloudflared.json"
@@ -85,7 +84,7 @@ if [ -f "$CF_MENU" ]; then
     echo "已将 Cloudflared 菜单移动至服务菜单下"
 fi
 # 移动 Tailscale 菜单从 VPN 到 Services
-TS_MENU="package/luci-app-tailscale-community/root/usr/share/luci/menu.d/luci-app-tailscale-community.json"
+TS_MENU="feeds/luci/applications/luci-app-tailscale-community/root/usr/share/luci/menu.d/luci-app-tailscale-community.json"
 if [ -f "$TS_MENU" ]; then
     sed -i 's/admin\/vpn\/tailscale/admin\/services\/tailscale/g' "$TS_MENU"
     echo "已将 Tailscale 菜单移动至服务菜单下"
